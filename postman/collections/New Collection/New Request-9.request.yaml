@@ -1,0 +1,5 @@
+$kind: http-request
+name: New Request
+url: http://localhost:3000/api/products/1/deactivate
+method: PATCH
+order: 4502479228508192

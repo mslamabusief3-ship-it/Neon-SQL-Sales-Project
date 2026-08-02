@@ -1,0 +1,8 @@
+$kind: http-request
+name: New Request
+url: http://localhost:3000/api/products
+method: POST
+body:
+  type: json
+  content: '{ "name": "Broken JSON"'
+order: 4503533824584684

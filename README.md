@@ -1,21 +1,21 @@
-# مشروع تصميم قاعدة بيانات المتجر الإلكتروني - BATMAN TECHNOLOGY
+# E-commerce REST API
 
-## 👤 معلومات الطالب
-* **الاسم: MUSALAM ABU SIEF** 
-* **الرقم الجامعي: 320230605014**
+A RESTful backend API for an e-commerce platform built with Node.js, Express.js, and Neon PostgreSQL.
 
-## 📝 وصف المشروع
-قاعدة بيانات علائقية متكاملة لمتجر إلكتروني تقني، تم إنشاؤها وتجربتها على منصة **Neon PostgreSQL**. تهدف للربط السليم بين المستخدمين، المنتجات، الطلبات، وعمليات الدفع مع مراعاة أعلى معايير الجودة وتكامل البيانات.
+---
 
-## 🗄️ الجداول المكونة للقاعدة
-1. `users`: إدارة بيانات الحسابات والصلاحيات.
-2. `categories`: التصنيفات الرئيسية للمنتجات.
-3. `products`: بيانات المنتجات وأسعارها والمخزون.
-4. `orders`: طلبات العملاء وحالتها والعناوين.
-5. `order_items`: جدول وسيط لتفاصيل عناصر كل طلب بالسعر والكمية.
-6. `payments`: حركة وإجراءات دفع الطلبات.
+## 🛠️ Tech Stack & Prerequisites
 
+* **Node.js** (v18 or higher)
+* **Express.js**
+* **Neon PostgreSQL**
+* **Postman** (for testing)
 
-## 🔒 الأمان والسلامة
-* تم استخدام القيود (`CHECK`, `UNIQUE`, `FOREIGN KEY`) لضمان صحة البيانات المنطقية.
-* لم يتم رفع أو تضمين أي Sensitive Connection Strings أو كلمات مرور داخل المستودع.
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+```bash
+git clone [https://github.com/YOUR_USERNAME/ecommerce-api.git](https://github.com/YOUR_USERNAME/ecommerce-api.git)
+cd ecommerce-api

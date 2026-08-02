@@ -1,0 +1,18 @@
+$kind: http-request
+name: New Request
+url: http://localhost:3000/api/products
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"name\": \"Invalid Item\",\r
+
+    \  \"price\": -10,\r
+
+    \  \"stock_quantity\": 5,\r
+
+    \  \"sku\": \"NEG-PRICE\"\r
+
+    }"
+order: 4060463352391670

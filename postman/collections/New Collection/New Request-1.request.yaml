@@ -1,0 +1,5 @@
+$kind: http-request
+name: New Request
+url: http://localhost:3000/api/products/99999
+method: GET
+order: 1583943801761044

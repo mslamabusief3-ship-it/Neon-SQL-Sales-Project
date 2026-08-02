@@ -1,0 +1,18 @@
+$kind: http-request
+name: New Request
+url: http://localhost:3000/api/products
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"category_id\": 1,\r
+
+    \  \"price\": 25.50,\r
+
+    \  \"stock_quantity\": 50,\r
+
+    \  \"sku\": \"MOUSE-102\"\r
+
+    }"
+order: 3224348954370204

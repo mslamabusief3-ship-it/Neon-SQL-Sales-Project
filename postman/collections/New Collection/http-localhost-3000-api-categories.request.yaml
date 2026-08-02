@@ -1,0 +1,9 @@
+$kind: http-request
+name: http://localhost:3000/api/categories
+description: ""
+url: http://localhost:3000/api/products
+method: GET
+body:
+  type: json
+  content: ""
+order: 1785592194406

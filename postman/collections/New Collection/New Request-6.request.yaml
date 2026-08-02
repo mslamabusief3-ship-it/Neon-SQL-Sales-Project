@@ -1,0 +1,22 @@
+$kind: http-request
+name: New Request
+url: http://localhost:3000/api/products
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"category_id\": 1,\r
+
+    \  \"name\": \"New Mechanical Keyboard\",\r
+
+    \  \"description\": \"High quality RGB keyboard\",\r
+
+    \  \"price\": 89.99,\r
+
+    \  \"stock_quantity\": 25,\r
+
+    \  \"sku\": \"KB-2026-NEW\"\r
+
+    }"
+order: 4492852358539503
